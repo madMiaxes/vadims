@@ -1,0 +1,10 @@
+bin/
+obj/
+publish/
+publish-nonpf/
+.vs/
+*.user
+*.suo
+*.log
+appsettings.Development.json
+!appsettings.json
